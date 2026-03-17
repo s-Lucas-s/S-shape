@@ -1,0 +1,71 @@
+[2026-03-17 10:30:42]	[info] incremental build: 31 source files changed
+These source files will be recompiled
+---
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Hardware\OLED.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Hardware\OLED_Data.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\misc.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_adc.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_bkp.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_can.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_cec.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_crc.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_dac.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_dbgmcu.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_dma.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_exti.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_flash.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_fsmc.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_gpio.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_i2c.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_iwdg.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_pwr.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_rcc.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_rtc.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_sdio.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_spi.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_tim.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_usart.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Library\stm32f10x_wwdg.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Start\core_cm3.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Start\startup_stm32f10x_md.s': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\Start\system_stm32f10x.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\System\Delay.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\User\main.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\User\stm32f10x_it.c': object (.o) file not exist
+
+[2026-03-17 10:30:43]	compilation failed at : "d:\keil0\kile\32\code\stepping_motor\S_shape\User\main.c", exit code: 1
+command: 
+  "D:\keil\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -IStart -ILibrary -IUser -ISystem -IHardware -I.cmsis/include -I"RTE/_Target 1" -D"USE_STDPERIPH_DRIVER" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -O0 --split_sections --no-multibyte-chars -g -o ".\build\Target 1\.obj\User\main.o" --no_depend_system_headers --depend ".\build\Target 1\.obj\User\main.d" .\User\main.c
+   at unify_builder.Program.compileByMulThread(Int32 thrNum, CmdInfo[] cmds_, List`1 errLogs)
+   at unify_builder.Program.Main(String[] args_)
+---
+"System\Delay.h", line 4: Error:  #20: identifier "uint32_t" is undefined
+  void Delay_us(uint32_t us);
+                ^
+"System\Delay.h", line 5: Error:  #20: identifier "uint32_t" is undefined
+  void Delay_ms(uint32_t ms);
+                ^
+"System\Delay.h", line 6: Error:  #20: identifier "uint32_t" is undefined
+  void Delay_s(uint32_t s);
+               ^
+.\User\main.c: 0 warnings, 3 errors
+
+[2026-03-17 10:32:10]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'d:\keil0\kile\32\code\stepping_motor\S_shape\System\Delay.c': source file has been changed.
+'d:\keil0\kile\32\code\stepping_motor\S_shape\User\main.c': object (.o) file not exist
+
+[2026-03-17 10:32:10]	[done]
+	build successfully !
+
+[2026-03-17 13:34:02]	[info] incremental build: 3 source files changed
+These source files will be recompiled
+---
+'d:\keil0\kile\32\code\stepping_motor\S_shape\System\malloc.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\System\sys.c': object (.o) file not exist
+'d:\keil0\kile\32\code\stepping_motor\S_shape\User\main.c': source file has been changed.
+
+[2026-03-17 13:34:03]	[done]
+	build successfully !
+

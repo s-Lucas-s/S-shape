@@ -1,0 +1,5 @@
+{
+    "editor.rulers": [
+        { "column": 80, "color": "#87CEEB" }   // 天蓝色
+    ]
+}
